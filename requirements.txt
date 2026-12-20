@@ -1,0 +1,12 @@
+#   该文件主要作用就是约定pip install 需要的包和对应版本
+
+langchain==1.7.0
+langchain-core==1.9.5
+langchain-openai==1.8.11
+langchain-community==0.4.2
+langchain-text-splitters==1.2.0
+dashscope==2.1.7
+streamlit==1.68.0
+pypdf==7.4.2
+python-dotenv==1.2.4
+langchain-chroma==1.2.0
